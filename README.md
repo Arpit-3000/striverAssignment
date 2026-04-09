@@ -4,7 +4,9 @@ A beautiful, modern wall calendar built with Next.js, React, and Tailwind CSS. F
 
 ![Interactive Wall Calendar](https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&h=600&fit=crop)
 
+VERCEL LINK - (https://striver-assignment-gules.vercel.app/)
 ## ✨ Features
+
 
 ### 🎨 Modern UI Design
 - **Authentic Wall Calendar Look**: Complete with spiral binding at the top
